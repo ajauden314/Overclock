@@ -17,3 +17,10 @@ label{display:block;margin:8px 0}label select,label input{display:block;width:10
 #out{height:300px;overflow:auto;white-space:pre-wrap}#cmd{width:100%;font:inherit;color:var(--c)}
 #toast{position:fixed;bottom:16px;right:16px;color:var(--c)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.tm{border:1px solid var(--c);box-shadow:0 0 24px #22e6ff22;background:var(--p);border-radius:6px;padding:10px}
+.tabs{display:flex;gap:4px;overflow-x:auto}.tabs button{border-color:transparent;white-space:nowrap}.tabs .on{border-bottom-color:var(--c);color:var(--c)}
+.perf{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px}.perf aside button{display:block;width:100%;text-align:left;margin-bottom:8px;border-color:var(--l)}.perf aside .on{border-color:var(--c);background:#22e6ff18}
+.perf svg{display:block;width:100%;background:#000;border:1px solid var(--l)}aside svg{height:40px}.big{height:260px}
+.cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:4px}.cores svg{height:42px}
+.list{max-height:460px;overflow:auto}th[data-s]{cursor:pointer}
+@media(max-width:640px){.perf{grid-template-columns:1fr}}
